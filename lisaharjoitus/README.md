@@ -33,4 +33,4 @@ classDiagram
 
 ```
 ## Picture of a 2 way trip to Oslo
-![Image of Oslo trip](/toOslo.png)
+![Image of Oslo trip](/lisaharjoitus/toOslo.png)
