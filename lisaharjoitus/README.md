@@ -26,7 +26,7 @@ classDiagram
         - vector<City> cities
     }
     class Print{
-        + printWhereTo() void
+        + printWhereTo(CityDB &cityDB) void
         + printHeader() void
         + printFinish() void
         + printEmissionInfo(City &city) void
