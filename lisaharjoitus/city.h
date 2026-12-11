@@ -9,6 +9,7 @@ class City
 public:
     City(const int &num, const string &c, const int &dP, const int &dT);
     void printCity();
+    int getDestID() const;
     string getDestCity() const;
     int getDistancePlane() const;
     int getDistanceTrain() const;

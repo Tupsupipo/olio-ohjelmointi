@@ -1,9 +1,7 @@
 #include "citydb.h"
 
-vector<City> CityDB::getCities(){
-
-    vector<City> cities;
-
+CityDB::CityDB()
+{
     cities.emplace_back(1, "Tukholma    ",1820,2520);
     cities.emplace_back(2, "Oslo        ",2600,3600);
     cities.emplace_back(3, "Koopenhamina",2800,3800);
@@ -15,5 +13,16 @@ vector<City> CityDB::getCities(){
     cities.emplace_back(9, "Paraha      ",3650,5600);
     cities.emplace_back(10,"Varsova     ",2860,6200);
 
+}
+vector<City> &CityDB::getCities(){
     return cities;
+}
+
+City *CityDB::findByID(int id)
+{
+    for(City &city : cities){
+        if(city.getDestID() == id)
+            return &city;
+    }
+    return 0;
 }

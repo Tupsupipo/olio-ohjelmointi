@@ -14,6 +14,11 @@ void City::printCity(){
         cout<<"|"<<destID<<" | "<<destCity<<" | "<<distancePlane<<" | "<<distanceTrain<<" |"<<endl;
 }
 
+int City::getDestID() const
+{
+    return destID;
+}
+
 string City::getDestCity() const
 {
     return destCity;

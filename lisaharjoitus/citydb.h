@@ -7,7 +7,11 @@
 class CityDB
 {
 public:
-    static vector<City> getCities();
+    CityDB();
+    vector<City> &getCities();
+    City *findByID(int);
+private:
+    vector<City> cities;
 };
 
 #endif // CITYDB_H

@@ -5,12 +5,13 @@ With this calculator, you can find out how mush emissions are emitted when trave
 ```mermaid
 classDiagram
     class City{
-        - destID int
-        - destCity string
-        - distancePlane int
-        - distanceTrain int
+        - int destID
+        - string destCity
+        - int distancePlane
+        - int distanceTrain
         + City(int, string, int, int)
         + printCity() void
+        + getDestID() int
         + getDestCity() string
         + getDistancePlane() int
         + getDistanceTrain() int
@@ -19,18 +20,21 @@ classDiagram
         + setDestCity(string) void
     }
     class CityDB{
-        +getCities() : vector<City>
+        + CityDB()
+        + getCities() vector<City>
+        + findByID(int) City
+        - vector<City> cities
     }
     class Print{
         + printWhereTo() void
         + printHeader() void
         + printFinish() void
-        + printEmissionInfo(int) void
+        + printEmissionInfo(City &city) void
     }
-    City <-- CityDB
+
+    CityDB *-- City
     Print --> CityDB
     Print --> City
-
 ```
 ## Picture of a 2 way trip to Oslo
 ![Image of Oslo trip](/lisaharjoitus/toOslo.png)
